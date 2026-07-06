@@ -1,0 +1,187 @@
+<!doctype html>
+<!--
+  Ruminate — Account & Data Deletion (static page for the Play Store "Delete account URL").
+  Host this on GitHub Pages alongside privacy-policy.html and use the resulting URL in Play Console.
+
+  ▸ Requirements this page satisfies (Google Play Data Safety):
+      1. Refers to the app + developer name shown on the store listing (Ruminate · RayRL).
+      2. Prominently lists the steps to request deletion (in-app + email fallback).
+      3. Specifies what data is deleted vs. kept, and the retention period (30 days).
+
+  ▸ ONE THING TO CHECK before publishing: the contact email below (search for
+    "CONTACT_EMAIL"). It's set to rayyanrizwan40@gmail.com to match the privacy policy.
+    Google requires this address to be reachable.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ruminate — Delete Your Account &amp; Data</title>
+  <style>
+    :root {
+      --bg: #fdfcf3;
+      --bg-end: #f0fcf9;
+      --mint: #62BFAD;
+      --mint-deep: #006b5d;
+      --text-dark: #131d1c;
+      --text-mid: #3e4946;
+      --text-soft: #6e7a76;
+      --card: #ffffff;
+      --border: rgba(98,191,173,0.25);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-mid);
+      line-height: 1.6;
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-end) 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      color: var(--text-dark);
+      letter-spacing: -0.5px;
+      margin: 0 0 4px;
+    }
+    .updated { color: var(--text-soft); font-size: 0.85rem; margin: 0; }
+    .intro {
+      background: rgba(98,191,173,0.10);
+      border: 1px solid rgba(98,191,173,0.30);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 24px 0;
+      color: var(--text-mid);
+    }
+    .intro strong { color: var(--mint-deep); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 14px 0;
+    }
+    section h2 {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      margin: 0 0 8px;
+    }
+    section p { margin: 0 0 10px; }
+    section p:last-child { margin-bottom: 0; }
+    ol, ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    li strong { color: var(--text-dark); }
+    a { color: var(--mint-deep); }
+    .pill {
+      display: inline-block;
+      background: rgba(98,191,173,0.14);
+      color: var(--mint-deep);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      color: var(--text-soft);
+      font-size: 0.8rem;
+      margin-top: 28px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1413;
+        --bg-end: #0b1211;
+        --text-dark: #eef6f4;
+        --text-mid: #c4d0cd;
+        --text-soft: #8fa09b;
+        --card: #131c1a;
+        --border: rgba(98,191,173,0.22);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Delete Your Account &amp; Data</h1>
+      <p class="updated">Ruminate (by RayRL) · Last updated July 2026</p>
+    </header>
+
+    <div class="intro">
+      This page explains how to request deletion of your <strong>Ruminate</strong> account and the
+      data associated with it. Ruminate is a <strong>local-first</strong> app — an account is only
+      created if you choose to sign up for streaks and social features. If you never signed in,
+      there is no account or server-side data to delete.
+    </div>
+
+    <section>
+      <h2>Option 1 — Delete in the app (fastest)</h2>
+      <ol>
+        <li>Open <strong>Ruminate</strong> on your device.</li>
+        <li>Go to <strong>Settings</strong>.</li>
+        <li>Tap <strong>Delete Account</strong>.</li>
+        <li>Confirm <strong>Delete forever</strong> in the prompt.</li>
+      </ol>
+      <p>Your account and all associated server-side data are removed immediately, and any residual
+        copies in backups are purged within 30 days (see below).</p>
+    </section>
+
+    <section>
+      <h2>Option 2 — Request deletion by email</h2>
+      <p>If you have uninstalled the app or can't sign in, email us and we'll delete your account
+        for you:</p>
+      <ul>
+        <!-- CONTACT_EMAIL: change this address if needed. Must be reachable for Google review. -->
+        <li>Write to <a href="mailto:rayyanrizwan40@gmail.com?subject=Delete%20my%20Ruminate%20account">rayyanrizwan40@gmail.com</a>
+          with the subject <span class="pill">Delete my Ruminate account</span></li>
+        <li>Include the <strong>email address you used to sign up</strong> so we can locate your account.</li>
+      </ul>
+      <p>We verify ownership of the email, complete the deletion, and confirm back to you — within
+        <strong>30 days</strong> of your request.</p>
+    </section>
+
+    <section>
+      <h2>What data is deleted</h2>
+      <p>Deleting your account permanently removes all of the following from our servers:</p>
+      <ul>
+        <li>Your <strong>account</strong> and <strong>email address</strong></li>
+        <li>Your <strong>username</strong> and profile</li>
+        <li>Your <strong>friendships</strong> and pending friend requests</li>
+        <li>Your <strong>rule-break history</strong> and streak data</li>
+        <li>Your <strong>push-notification token</strong></li>
+      </ul>
+      <p>App data stored only on your device (your rules, streak counter, and settings in local
+        storage) is cleared the moment you sign out or uninstall the app.</p>
+    </section>
+
+    <section>
+      <h2>What is kept, and for how long</h2>
+      <ul>
+        <li><strong>Backups:</strong> deleted records may persist in encrypted database backups for
+          up to <strong>30 days</strong>, after which they are permanently purged.</li>
+        <li><strong>Bug reports:</strong> if you emailed us a bug report, that support message and
+          any screenshots you attached live in our support inbox and are not tied to your account.
+          Email us at the address above to have that correspondence deleted too.</li>
+      </ul>
+      <p>We do not retain any of your personal data beyond these periods, and we never sell or share
+        it with advertisers or analytics providers.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <!-- CONTACT_EMAIL: keep in sync with the address above. -->
+      <p>Questions about deletion or your data? Reach us at
+        <a href="mailto:rayyanrizwan40@gmail.com">rayyanrizwan40@gmail.com</a>.
+        We aim to respond within 5 business days.</p>
+    </section>
+
+    <footer>© 2026 RayRL · Ruminate</footer>
+  </div>
+</body>
+</html>
