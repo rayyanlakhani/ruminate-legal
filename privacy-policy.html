@@ -1,0 +1,169 @@
+<!doctype html>
+<!--
+  Ruminate — Privacy Policy (static page for the Play Store "Privacy policy" URL).
+  Host this on GitHub Pages and use the resulting URL in Play Console.
+
+  ▸ ONE THING TO CHECK before publishing: the contact email below (search for
+    "CONTACT_EMAIL"). It's set to rayrlapps@gmail.com — change it if you want
+    a different inbox. Google requires this address to be reachable.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ruminate — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #fdfcf3;
+      --bg-end: #f0fcf9;
+      --mint: #62BFAD;
+      --mint-deep: #006b5d;
+      --text-dark: #131d1c;
+      --text-mid: #3e4946;
+      --text-soft: #6e7a76;
+      --card: #ffffff;
+      --border: rgba(98,191,173,0.25);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-mid);
+      line-height: 1.6;
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-end) 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      color: var(--text-dark);
+      letter-spacing: -0.5px;
+      margin: 0 0 4px;
+    }
+    .updated { color: var(--text-soft); font-size: 0.85rem; margin: 0; }
+    .intro {
+      background: rgba(98,191,173,0.10);
+      border: 1px solid rgba(98,191,173,0.30);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 24px 0;
+      color: var(--text-mid);
+    }
+    .intro strong { color: var(--mint-deep); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 14px 0;
+    }
+    section h2 {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      margin: 0 0 8px;
+    }
+    section p { margin: 0 0 10px; }
+    section p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--mint-deep); }
+    footer {
+      text-align: center;
+      color: var(--text-soft);
+      font-size: 0.8rem;
+      margin-top: 28px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1413;
+        --bg-end: #0b1211;
+        --text-dark: #eef6f4;
+        --text-mid: #c4d0cd;
+        --text-soft: #8fa09b;
+        --card: #131c1a;
+        --border: rgba(98,191,173,0.22);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Ruminate · Last updated July 2026</p>
+    </header>
+
+    <div class="intro">
+      Ruminate is a <strong>local-first</strong> app. Most of what it does never leaves your
+      device. When social or support features are used, we collect the minimum necessary
+      data — and you stay in control of it.
+    </div>
+
+    <section>
+      <h2>What we collect</h2>
+      <p>Ruminate collects only what is needed to run the app:</p>
+      <ul>
+        <li><strong>Email address and username</strong> — to create your account and let friends find you.</li>
+        <li><strong>Push notification token</strong> — to deliver the friend-break alerts you opt into.</li>
+        <li><strong>Rule-break events</strong> — timestamps and app names when you exceed a self-set daily limit, shared with your confirmed friends only.</li>
+        <li><strong>Bug reports</strong> — if you choose to submit a bug report, we receive the title, description and steps you write, any screenshots you attach, and basic technical details (your app version, device model, OS version, and a submission timestamp) to help us diagnose the issue.</li>
+      </ul>
+      <p>We do not collect browsing history, location, or any data from the apps you block.</p>
+    </section>
+
+    <section>
+      <h2>Permissions we use</h2>
+      <p><strong>Accessibility Service.</strong> Ruminate uses Android's Accessibility Service to detect when a blocked app comes to the foreground and show the buffer screen. The service is declared without the ability to retrieve window content (<code>canRetrieveWindowContent=&quot;false&quot;</code>) and subscribes only to window-state-change events, so it receives the package name of the app you just opened and nothing else. It cannot read text on your screen, intercept input, or transmit any data off your device.</p>
+      <p><strong>Usage Access.</strong> Ruminate uses the Usage Access permission to see which app is currently in the foreground so it can enforce the limits you set. This information stays on your device and is not sent anywhere.</p>
+    </section>
+
+    <section>
+      <h2>How we use it</h2>
+      <p>Your data is used solely to operate Ruminate:</p>
+      <ul>
+        <li>Streak tracking and rule-break accountability with friends you add.</li>
+        <li>Push notifications for friend-break alerts (can be turned off in Settings).</li>
+        <li>Responding to and diagnosing bug reports you send us.</li>
+      </ul>
+      <p>We never sell, rent, or share your data with advertisers or third-party analytics services.</p>
+    </section>
+
+    <section>
+      <h2>Data storage &amp; third parties</h2>
+      <p>App state (your rules, streak, and settings) is stored locally on your device using AsyncStorage. Ruminate sets <code>android:allowBackup=&quot;false&quot;</code> and excludes every storage domain from Android Auto Backup and device transfer, so this data is never uploaded to Google Drive and does not survive uninstalling the app.</p>
+      <p>Account and social data is stored on <strong>Supabase</strong>, a hosted PostgreSQL service with encryption at rest and in transit, processing data in the EU (West). See <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</p>
+      <p>Bug reports you submit are delivered to our support inbox through <strong>Resend</strong>, an email delivery provider. Resend processes the report only to transmit it to us. See <a href="https://resend.com/legal/privacy-policy">resend.com/legal/privacy-policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Your rights</h2>
+      <p>You can delete your account and all associated data at any time from <strong>Settings → Delete Account</strong>. This permanently removes your profile, friendships, and rule-break history from our servers within 30 days. Local device data is cleared immediately on sign-out.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>Ruminate is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>We may update this policy as the app evolves. Significant changes will be communicated through an in-app notice. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <!-- CONTACT_EMAIL: change this address if needed. Must be reachable for Google review. -->
+      <p>Questions about this policy or your data? Reach us at
+        <a href="mailto:rayrlapps@gmail.com">rayrlapps@gmail.com</a>.
+        We aim to respond within 5 business days.</p>
+    </section>
+
+    <footer>© 2026 RayRL · Ruminate</footer>
+  </div>
+</body>
+</html>
