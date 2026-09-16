@@ -95,7 +95,7 @@
   <div class="wrap">
     <header>
       <h1>Privacy Policy</h1>
-      <p class="updated">Ruminate · Last updated July 2026</p>
+      <p class="updated">Ruminate · Last updated September 2026</p>
     </header>
 
     <div class="intro">
@@ -110,7 +110,7 @@
       <ul>
         <li><strong>Email address and username</strong> — to create your account and let friends find you.</li>
         <li><strong>Push notification token</strong> — to deliver the friend-break alerts you opt into.</li>
-        <li><strong>Rule-break events</strong> — timestamps and app names when you exceed a self-set daily limit, shared with your confirmed friends only.</li>
+        <li><strong>Rule-break events</strong> — timestamps, app names and unlock counts when you exceed a self-set daily limit, shared with your confirmed friends only.</li>
         <li><strong>Bug reports</strong> — if you choose to submit a bug report, we receive the title, description and steps you write, any screenshots you attach, and basic technical details (your app version, device model, OS version, and a submission timestamp) to help us diagnose the issue.</li>
       </ul>
       <p>We do not collect browsing history, location, or any data from the apps you block.</p>
@@ -118,7 +118,7 @@
 
     <section>
       <h2>Permissions we use</h2>
-      <p><strong>Accessibility Service.</strong> Ruminate uses Android's Accessibility Service to detect when a blocked app comes to the foreground and show the buffer screen. The service is declared without the ability to retrieve window content (<code>canRetrieveWindowContent=&quot;false&quot;</code>) and subscribes only to window-state-change events, so it receives the package name of the app you just opened and nothing else. It cannot read text on your screen, intercept input, or transmit any data off your device.</p>
+      <p><strong>Accessibility Service.</strong> Ruminate uses Android's Accessibility Service to detect when a blocked app comes to the foreground and show the buffer screen. The service is declared without the ability to retrieve window content (<code>canRetrieveWindowContent=&quot;false&quot;</code>) and subscribes only to window-state-change events, so it receives the package name of the app you just opened and nothing else. It cannot read text on your screen or intercept input. What it detects stays on your device, with one exception: if you are signed in and exceed a daily target you set, the app's name and your unlock count are saved to your account and shared with your confirmed friends (see <strong>Rule-break events</strong> above).</p>
       <p><strong>Usage Access.</strong> Ruminate uses the Usage Access permission to see which app is currently in the foreground so it can enforce the limits you set. This information stays on your device and is not sent anywhere.</p>
     </section>
 
